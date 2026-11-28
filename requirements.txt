@@ -1,0 +1,8 @@
+customtkinter==6.0.0
+pillow==13.0.0
+matplotlib==3.7.5
+google-genai==2.34.0
+keyring==25.7.0
+certifi==2026.10.23
+pymupdf==1.28.2
+pypdf==6.17.0

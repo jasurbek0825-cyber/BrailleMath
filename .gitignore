@@ -1,0 +1,15 @@
+venv/
+.venv/
+venv312/
+venv_new/
+__pycache__/
+*.pyc
+build/
+dist/
+.formula_ocr*
+.env
+*.key
+natija/
+main_zaxira*.py
+.idea/
+mathcat2/

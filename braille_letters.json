@@ -1,0 +1,461 @@
+{
+  "izoh": "Faqat harflar. Matematika belgilari Nemeth (MathCAT) orqali olinadi. 'ZIDDIYATLI' yozuvlar hal qilinmaguncha dastur ularni o'tkazmaydi.",
+  "harflar": [
+    {
+      "harf": "a",
+      "yozuv": "lotin",
+      "unicode": "⠁",
+      "dots": [
+        1
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "b",
+      "yozuv": "lotin",
+      "unicode": "⠃",
+      "dots": [
+        1,
+        2
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "c",
+      "yozuv": "lotin",
+      "unicode": "⠉",
+      "dots": [
+        1,
+        4
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "d",
+      "yozuv": "lotin",
+      "unicode": "⠙",
+      "dots": [
+        1,
+        4,
+        5
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "e",
+      "yozuv": "lotin",
+      "unicode": "⠑",
+      "dots": [
+        1,
+        5
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "f",
+      "yozuv": "lotin",
+      "unicode": "⠋",
+      "dots": [
+        1,
+        2,
+        4
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "g",
+      "yozuv": "lotin",
+      "unicode": "⠛",
+      "dots": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "h",
+      "yozuv": "lotin",
+      "unicode": "⠓",
+      "dots": [
+        1,
+        2,
+        5
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "i",
+      "yozuv": "lotin",
+      "unicode": "⠊",
+      "dots": [
+        2,
+        4
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "j",
+      "yozuv": "lotin",
+      "unicode": "⠚",
+      "dots": [
+        2,
+        4,
+        5
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "k",
+      "yozuv": "lotin",
+      "unicode": "⠅",
+      "dots": [
+        1,
+        3
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "l",
+      "yozuv": "lotin",
+      "unicode": "⠇",
+      "dots": [
+        1,
+        2,
+        3
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "m",
+      "yozuv": "lotin",
+      "unicode": "⠍",
+      "dots": [
+        1,
+        3,
+        4
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "n",
+      "yozuv": "lotin",
+      "unicode": "⠝",
+      "dots": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "o",
+      "yozuv": "lotin",
+      "unicode": "⠕",
+      "dots": [
+        1,
+        3,
+        5
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "p",
+      "yozuv": "lotin",
+      "unicode": "⠏",
+      "dots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "q",
+      "yozuv": "lotin",
+      "unicode": "⠟",
+      "dots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "r",
+      "yozuv": "lotin",
+      "unicode": "⠗",
+      "dots": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "s",
+      "yozuv": "lotin",
+      "unicode": "⠎",
+      "dots": [
+        2,
+        3,
+        4
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "t",
+      "yozuv": "lotin",
+      "unicode": "⠞",
+      "dots": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "u",
+      "yozuv": "lotin",
+      "unicode": "⠥",
+      "dots": [
+        1,
+        3,
+        6
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "v",
+      "yozuv": "lotin",
+      "unicode": "⠧",
+      "dots": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "w",
+      "yozuv": "lotin",
+      "unicode": "⠺",
+      "dots": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "x",
+      "yozuv": "lotin",
+      "unicode": "⠭",
+      "dots": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "y",
+      "yozuv": "lotin",
+      "unicode": "⠽",
+      "dots": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "z",
+      "yozuv": "lotin",
+      "unicode": "⠵",
+      "dots": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "holat": "xalqaro",
+      "izoh": "Xalqaro lotin Brayl alifbosi"
+    },
+    {
+      "harf": "o'",
+      "yozuv": "lotin",
+      "unicode": "⠪",
+      "dots": [
+        2,
+        4,
+        6
+      ],
+      "holat": "tekshirilmagan",
+      "izoh": "Gemini ma'lumoti, mutaxassis tasdiqlamagan"
+    },
+    {
+      "harf": "sh",
+      "yozuv": "lotin",
+      "unicode": "⠱",
+      "dots": [
+        1,
+        5,
+        6
+      ],
+      "holat": "tekshirilmagan",
+      "izoh": "Gemini ma'lumoti, mutaxassis tasdiqlamagan"
+    },
+    {
+      "harf": "ch",
+      "yozuv": "lotin",
+      "unicode": "⠯",
+      "dots": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "holat": "tekshirilmagan",
+      "izoh": "Gemini ma'lumoti, mutaxassis tasdiqlamagan"
+    },
+    {
+      "harf": "ng",
+      "yozuv": "lotin",
+      "unicode": "⠩",
+      "dots": [
+        1,
+        4,
+        6
+      ],
+      "holat": "tekshirilmagan",
+      "izoh": "Gemini ma'lumoti, mutaxassis tasdiqlamagan (oldingi variantda ⢩ edi)"
+    },
+    {
+      "harf": "'",
+      "yozuv": "lotin",
+      "unicode": "⠄",
+      "dots": [
+        3
+      ],
+      "holat": "tekshirilmagan",
+      "izoh": "Gemini ma'lumoti, mutaxassis tasdiqlamagan (tutuq belgisi, 3-nuqta)"
+    },
+    {
+      "harf": "g'",
+      "yozuv": "lotin",
+      "unicode": "⠻",
+      "dots": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "holat": "foydalanuvchi_tanlovi",
+      "izoh": "Yangi alifbodagi Ğ/ğ belgisiga mos. Foydalanuvchi tanlovi, mutaxassis tasdig'i yo'q"
+    },
+    {
+      "harf": "ў",
+      "yozuv": "kirill",
+      "unicode": "⠪",
+      "dots": [
+        2,
+        4,
+        6
+      ],
+      "holat": "tekshirilmagan",
+      "izoh": "Gemini ma'lumoti, mutaxassis tasdiqlamagan"
+    },
+    {
+      "harf": "қ",
+      "yozuv": "kirill",
+      "unicode": "⠟",
+      "dots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "holat": "tekshirilmagan",
+      "izoh": "Gemini ma'lumoti, mutaxassis tasdiqlamagan (oldingi variantda ⠽ edi)"
+    },
+    {
+      "harf": "ҳ",
+      "yozuv": "kirill",
+      "unicode": "⠣",
+      "dots": [
+        1,
+        2,
+        6
+      ],
+      "holat": "tekshirilmagan",
+      "izoh": "Gemini ma'lumoti, mutaxassis tasdiqlamagan"
+    },
+    {
+      "harf": "ғ",
+      "yozuv": "kirill",
+      "unicode": null,
+      "dots": null,
+      "holat": "ZIDDIYATLI",
+      "izoh": "g' bilan bir xil ziddiyat: ⠻ yoki ⠷. Mutaxassis tanlasin.",
+      "nomzodlar": [
+        "⠻",
+        "⠷"
+      ]
+    },
+    {
+      "harf": "ğ",
+      "yozuv": "lotin",
+      "unicode": "⠻",
+      "dots": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "holat": "foydalanuvchi_tanlovi",
+      "izoh": "g' bilan bir xil belgi (Ğ/ğ). Mutaxassis tasdig'i yo'q"
+    }
+  ]
+}
