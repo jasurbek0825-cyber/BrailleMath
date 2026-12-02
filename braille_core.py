@@ -191,6 +191,11 @@ def text_to_braille(text, letters):
             out.append(table[matched])
             i += len(matched)
             continue
+        if ch == '"':
+            prev = s[i - 1] if i > 0 else " "
+            out.append("⠦" if (prev.isspace() or prev in "([{") else "⠴")
+            i += 1
+            continue
         if ch in PUNCTUATION:
             out.append(PUNCTUATION[ch])
             i += 1

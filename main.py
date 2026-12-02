@@ -1403,6 +1403,8 @@ class App(ctk.CTk):
         size = (max(1, int(w * r)), max(1, int(h * r)))
         cimg = ctk.CTkImage(light_image=pil, dark_image=pil, size=size)
         setattr(self, attr, cimg)
+        # Oxirgi 8 ta tasvirni saqlaymiz, Tk ularni erta yig'ib yubormasligi uchun
+        self._img_keep = (getattr(self, "_img_keep", []) + [cimg])[-8:]
         label.configure(image=cimg, text="")
 
     def _redraw_images(self):
@@ -1782,18 +1784,24 @@ class App(ctk.CTk):
         self.toast("Saqlandi: " + os.path.basename(base) + " (.brf, .txt, .tex, .json, rasm)", "ok", 5000)
         self._say("Saqlandi: " + os.path.dirname(path), OK_COLOR)
 
+    def _blank(self):
+        # Shaffof 1x1 rasm: eski rasmni almashtiradi
+        if getattr(self, "_blank_img", None) is None:
+            from PIL import Image
+            pil = Image.new("RGBA", (1, 1), (0, 0, 0, 0))
+            self._blank_img = ctk.CTkImage(light_image=pil, dark_image=pil, size=(1, 1))
+        return self._blank_img
+
     def clear_all(self):
         self.original = None
         self.src_name = ""
         self._render_pil = None
-        # Avval label'lardan rasmni olib tashlaymiz, keyin ma'lumotnomalarni o'chiramiz.
-        # Aks holda Tk eski rasmga murojaat qilib "image doesn't exist" xatosini beradi.
         try:
-            self.img_label.configure(image=None, text=HINT_IMAGE)
+            self.img_label.configure(image=self._blank(), text=HINT_IMAGE)
         except Exception:  # noqa
             pass
         try:
-            self.render_label.configure(image=None, text="—")
+            self.render_label.configure(image=self._blank(), text="—")
         except Exception:  # noqa
             pass
         self._img_c = self._render_c = None
@@ -1801,7 +1809,6 @@ class App(ctk.CTk):
         self._seq += 1
         self._clear_braille("Brayl natijasi shu yerda chiqadi")
         self._say("Rasm tanlang yoki Ctrl+V bosing")
-
 
 if __name__ == "__main__":
     App().mainloop()
